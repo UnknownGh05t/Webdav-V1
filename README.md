@@ -60,7 +60,7 @@ nano index.html
 ### 2. Menjalankan Alat
 Eksekusi file utama menggunakan Python:
 ```bash
-python webdav_tool.py
+python webdav.py
 ```
 
 ### 📖 Panduan Menu:
